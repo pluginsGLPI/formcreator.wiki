@@ -25,7 +25,7 @@ At the same time, the plugin allow the creation of one or more tickets when the 
 * Formatting the ticket set: answers to questions displayed, tickets templates.
 * Preview form created directly in the configuration.
 
-See the [changelogs]()
+See the [changelogs](https://github.com/pluginsGLPI/formcreator/wiki/Changelogs)
 
 ## Using FormCreator
 
@@ -47,7 +47,7 @@ You can also help us debug the declared [issues](https://github.com/pluginsGLPI/
 
 You can submit your ideas of new feature by creating an [issue](https://github.com/pluginsGLPI/formcreator/issues) or adding comment on an existing issue (to add explanations or just to say "I'm also interested").
 
-See the [roadmap]()
+See the [roadmap](https://github.com/pluginsGLPI/formcreator/wiki/Roadmap)
 
 ### Help us debug
 
