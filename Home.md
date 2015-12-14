@@ -29,7 +29,7 @@ See the [changelogs](https://github.com/pluginsGLPI/formcreator/wiki/Changelogs)
 
 ## Using FormCreator
 
-1. Installation
+1. [Installation](https://github.com/pluginsGLPI/formcreator/wiki/Installation)
 2. Configuration
 
 ## Participating
