@@ -67,4 +67,4 @@ If you want Formcreator to be available in your native language and have a littl
 
 Join us on [Transifex](https://www.transifex.com/teclib/glpi-project-plugin-formcreator)
 
-**Current available languages :** French (France), Turkish (Turkey), English (United Kingdom) , Polish (Poland), Russian (Russia), Portuguese (Brazil), Hungarian (Hungary), Spanish (Argentina), Romanian (Romania), Czech (Czech Republic).
+**Current available languages :** Czech (Czech Republic), English (United Kingdom) , French (France), German (Germany), Hungarian (Hungary), Polish (Poland), Portuguese (Brazil), Romanian (Romania), Russian (Russia), Spanish (Argentina), Turkish (Turkey)
